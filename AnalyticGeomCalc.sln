@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnalyticGeomCalc", "AnalyticGeomCalc\AnalyticGeomCalc.csproj", "{CC4534ED-ACAE-4885-9B06-8806235F4401}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CC4534ED-ACAE-4885-9B06-8806235F4401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC4534ED-ACAE-4885-9B06-8806235F4401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC4534ED-ACAE-4885-9B06-8806235F4401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC4534ED-ACAE-4885-9B06-8806235F4401}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
